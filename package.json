@@ -79,10 +79,10 @@
     "@earendil-works/pi-coding-agent": "^1.6.0",
     "@earendil-works/pi-tui": "^1.6.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.6.0",
   "dependencies": {
-    "unbash": "^6.0.4"
+    "unbash": "^6.0.5"
   }
 }
