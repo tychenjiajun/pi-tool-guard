@@ -1,6 +1,6 @@
 {
   "name": "pi-tool-guard",
-  "version": "0.6.8",
+  "version": "0.6.9",
   "type": "module",
   "description": "Pi extension: runs an expensive bash command once and keeps its full log so the agent reads any slice instead of re-running, repairs LLM tool-call arguments (edit/write/read aliases plus trailing head/tail/grep pipeline extractors), and renames a misspelled tool call before pi dispatches it.",
   "main": "index.ts",
@@ -76,8 +76,8 @@
     "@earendil-works/pi-tui": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "^1.9.0",
-    "@earendil-works/pi-tui": "^1.9.0",
+    "@earendil-works/pi-coding-agent": "^1.10.0",
+    "@earendil-works/pi-tui": "^1.10.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },
